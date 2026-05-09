@@ -115,13 +115,13 @@ export const microsoftCertifications = [
         url: 'https://learn.microsoft.com/en-us/credentials/specializations/security/information-protection-and-governance',
         certs: [
             {
-                id: 'sc-400',
-                name: 'Information Protection and Compliance Administrator Associate',
-                code: 'SC-400',
+                id: 'sc-401',
+                name: 'Microsoft Certified: Information Security Administrator Associate',
+                code: 'SC-401',
                 url: 'https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/',
                 isMandatory: true,
                 minRequired: 1,
-                description: 'Candidates for the SC-400 exam are responsible for planning and implementing controls that meet organizational compliance needs. They translate requirements and compliance controls into technical implementations and assist organizational control owners in becoming and staying compliant. They work with stakeholders to implement technology that supports data lifecycle management and data protection, including data loss prevention (DLP) and information protection policies.',
+                description: 'Candidates for the SC-401 exam are responsible for planning and implementing controls that meet organizational compliance needs. They translate requirements and compliance controls into technical implementations and assist organizational control owners in becoming and staying compliant. They work with stakeholders to implement technology that supports data lifecycle management and data protection, including data loss prevention (DLP) and information protection policies.',
                 roles: ['Compliance Administrator', 'Security Engineer', 'Data Protection Officer']
             }
         ]
